@@ -21,7 +21,7 @@
 - [x] **02 - Passagem do Beco / Entrada do B** (`concepts/02_passagem_beco.jpg`)
   - *Foco:* Conectar direto ao Pátio Alto. Prédio de 3 andares com estrutura de concreto/tijolo e escadas de incêndio metálicas, rampa subterrânea com placa `BECO // PASSAGEM`, luz fria saindo do túnel e poste com fios.
 
-- [ ] **03 - Frente da Casa** (`concepts/03_frente_casa.jpg`)
+- [x] **03 - Frente da Casa** (`concepts/03_frente_casa.jpg`)
   - *Foco:* Conectar ao prédio de tijolos da Passagem do Beco. Casa de tijolos + anexo rebocado com portão de madeira, telhados de cerâmica, paletes encostados, caixas militares/madeira, barreiras de concreto e poças no asfalto.
 
 - [ ] **04 - Beco ao Lado do Banco** (`concepts/04_beco_banco.jpg`)
