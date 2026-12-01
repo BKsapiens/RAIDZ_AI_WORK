@@ -24,7 +24,7 @@
 - [x] **03 - Frente da Casa** (`concepts/03_frente_casa.jpg`)
   - *Foco:* Conectar ao prédio de tijolos da Passagem do Beco. Casa de tijolos + anexo rebocado com portão de madeira, telhados de cerâmica, paletes encostados, caixas militares/madeira, barreiras de concreto e poças no asfalto.
 
-- [ ] **04 - Beco ao Lado do Banco** (`concepts/04_beco_banco.jpg`)
+- [x] **04 - Beco ao Lado do Banco** (`concepts/04_beco_banco.jpg`)
   - *Foco:* Muro divisório de concreto desgastado com conduítes e arandelas, caçambas de lixo, caixas de madeira e sacos de areia na lateral do Banco, poças d'água e folhas secas no chão.
 
 - [ ] **05 - Corredor Traseiro / Posto Tático** (`concepts/05_corredor_traseiro.jpg`)
