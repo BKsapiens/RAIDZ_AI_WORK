@@ -46,7 +46,7 @@
 
 ## FASE 2 — INTERIORES (ALTO DETALHAMENTO)
 
-- [ ] **10 - Interior do Galpão** (`concepts/10a_galpao_mezanino.jpg` e `concepts/10b_galpao_oposta.jpg`)
+- [x] **10 - Interior do Galpão** (`concepts/10a_galpao_mezanino.jpg` e `concepts/10b_galpao_oposta.jpg`)
   - *Foco:* Usar as duas vistas em conjunto. Mezanino de chapa xadrez metálica com guarda-corpo, ponte rolante amarela com gancho, pilares com faixas de segurança, estantes porta-paletes azul/laranja, empilhadeira, zona vermelha no chão e luminárias fluorescentes frias.
 
 - [ ] **11 - Interior do Banco (Ponto A)** (`concepts/11_interior_banco.jpg`)
