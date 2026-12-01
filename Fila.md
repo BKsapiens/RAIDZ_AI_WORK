@@ -36,7 +36,7 @@
 - [x] **07 - Área da Piscina** (`concepts/07_piscina.jpg`)
   - *Foco:* Conectar à lateral direita da Frente do Banco. Água com profundidade/iluminação subaquática, escada metálica, boias, espreguiçadeiras com guarda-sóis, cadeira de salva-vidas, cobertura retrátil na borda e caixas/sacos de areia de cobertura.
 
-- [ ] **08 - Cemitério** (`concepts/08_cemiterio.jpg`)
+- [x] **08 - Cemitério** (`concepts/08_cemiterio.jpg`)
   - *Foco:* Conectar aos muros de pedra da Piscina. Caminhos de pedra cruzados, lápides e túmulos variados, grades baixas, mausoléus nos cantos, árvores/heras subindo nos muros de tijolo e posto iluminado em ciano no fundo esquerdo.
 
 - [ ] **09 - Área de Extração / Fuga** (`concepts/09_extracao.jpg`)
