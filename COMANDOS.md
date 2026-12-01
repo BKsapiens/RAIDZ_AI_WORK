@@ -1,0 +1,1 @@
+caso não tenha nenhum comando aqui e tiver finalizado tudo de uma última olhada no mapa e melhore o que acha que necessita ser melhorado, utilize ferramenta de geração de imagem para criar texturas boas para o jogo
