@@ -33,7 +33,7 @@
 - [x] **06 - Frente do Banco (Setor 04 / Ponto A)** (`concepts/06_frente_banco.jpg`)
   - *Foco:* Área bem preenchida e interativa. Fachada `BANCO // SETOR 04 A`, plataforma metálica elevada com sacos de areia/geradores/terminais na esquerda, linha de barreiras de concreto no centro, mesas de comando com monitores ciano e barricada tática na direita.
 
-- [ ] **07 - Área da Piscina** (`concepts/07_piscina.jpg`)
+- [x] **07 - Área da Piscina** (`concepts/07_piscina.jpg`)
   - *Foco:* Conectar à lateral direita da Frente do Banco. Água com profundidade/iluminação subaquática, escada metálica, boias, espreguiçadeiras com guarda-sóis, cadeira de salva-vidas, cobertura retrátil na borda e caixas/sacos de areia de cobertura.
 
 - [ ] **08 - Cemitério** (`concepts/08_cemiterio.jpg`)
