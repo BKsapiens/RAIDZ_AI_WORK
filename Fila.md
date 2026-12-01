@@ -30,7 +30,7 @@
 - [x] **05 - Corredor Traseiro / Posto Tático** (`concepts/05_corredor_traseiro.jpg`)
   - *Foco:* Divisória central, caçamba verde e caixas na parede, poças e rachaduras no chão, e posto avançado no canto com tenda amarela, LEDs ciano nas bordas e console tático iluminado.
 
-- [ ] **06 - Frente do Banco (Setor 04 / Ponto A)** (`concepts/06_frente_banco.jpg`)
+- [x] **06 - Frente do Banco (Setor 04 / Ponto A)** (`concepts/06_frente_banco.jpg`)
   - *Foco:* Área bem preenchida e interativa. Fachada `BANCO // SETOR 04 A`, plataforma metálica elevada com sacos de areia/geradores/terminais na esquerda, linha de barreiras de concreto no centro, mesas de comando com monitores ciano e barricada tática na direita.
 
 - [ ] **07 - Área da Piscina** (`concepts/07_piscina.jpg`)
