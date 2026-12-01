@@ -49,7 +49,7 @@
 - [x] **10 - Interior do Galpão** (`concepts/10a_galpao_mezanino.jpg` e `concepts/10b_galpao_oposta.jpg`)
   - *Foco:* Usar as duas vistas em conjunto. Mezanino de chapa xadrez metálica com guarda-corpo, ponte rolante amarela com gancho, pilares com faixas de segurança, estantes porta-paletes azul/laranja, empilhadeira, zona vermelha no chão e luminárias fluorescentes frias.
 
-- [ ] **11 - Interior do Banco (Ponto A)** (`concepts/11_interior_banco.jpg`)
+- [x] **11 - Interior do Banco (Ponto A)** (`concepts/11_interior_banco.jpg`)
   - *Foco:* Salão de mármore com teto em caixotões e lustres globo quentes, balcão dos caixas em madeira/mármore com grades douradas e divisores de fila, quiosque central de cobertura, placa suspensa `A // BANCO`, porta `ADMINISTRAÇÃO // COFRE` e jaula `ÁREA DE LOOT // DEPÓSITO` com luz ciano/amarela e paletes de loot dentro.
 
 - [ ] **12 - Interior do Hotel** (`concepts/12_interior_hotel.jpg`)
