@@ -15,7 +15,7 @@
 
 ## FASE 1 — EXTERIORES (CIRCUITO CONTÍNUO)
 
-- [ ] **01 - Pátio Alto (Zone A)** (`concepts/01_patio_alto.jpg`)
+- [x] **01 - Pátio Alto (Zone A)** (`concepts/01_patio_alto.jpg`)
   - *Foco:* Fachada com faixa LED ciano e placa `PÁTIO ALTO // ZONE A`, fachada do `GALPÃO // ACESSO 02`, empilhadeira, carrinho de carga, gerador com cabos, barreiras com sacos de areia e pneus, marcações no chão e ralos.
 
 - [ ] **02 - Passagem do Beco / Entrada do B** (`concepts/02_passagem_beco.jpg`)

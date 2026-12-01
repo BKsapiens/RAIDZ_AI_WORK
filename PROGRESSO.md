@@ -5,3 +5,4 @@ Acompanhamento visual lado a lado entre as concept arts (`/concepts`) e os print
 | # | Área | Status | Concept Art | Print Atual | Observações |
 | :-: | :--- | :-: | :---: | :---: | :--- |
 | 00 | Pátio Baixo | ✅ Concluído | ![Concept 00](concepts/00_patio_baixo.jpg) | ![Print 00](progresso/00_patio_baixo.jpg) | Referência base aprovada — 100% geometria própria em Luau |
+| 01 | Pátio Alto (Zone A) | ✅ Concluído | ![Concept 01](concepts/01_patio_alto.png) | ![Print 01](progresso/01_patio_alto.jpg) | Fachada LED ciano + `PÁTIO ALTO // ZONE A`, `GALPÃO // ACESSO 02` galvanizado, empilhadeira, gerador c/ cabos, carrinho de carga, carretel, barreiras + sacos + pneus, marcações e ralos *(obs: `01_patio_alto.png` está duplicada da Frente do Banco)* |
