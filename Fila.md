@@ -52,5 +52,5 @@
 - [x] **11 - Interior do Banco (Ponto A)** (`concepts/11_interior_banco.jpg`)
   - *Foco:* Salão de mármore com teto em caixotões e lustres globo quentes, balcão dos caixas em madeira/mármore com grades douradas e divisores de fila, quiosque central de cobertura, placa suspensa `A // BANCO`, porta `ADMINISTRAÇÃO // COFRE` e jaula `ÁREA DE LOOT // DEPÓSITO` com luz ciano/amarela e paletes de loot dentro.
 
-- [ ] **12 - Interior do Hotel** (`concepts/12_interior_hotel.jpg`)
+- [x] **12 - Interior do Hotel** (`concepts/12_interior_hotel.jpg`)
   - *Foco:* Área mais densa em mobília. Recepção (`HOTEL // RECEPÇÃO`) com chaveiro de parede, balcão de mármore, bar ao fundo sob o mezanino, sofás de couro e poltronas sobre tapetes, piso xadrez perto da escada, e mezanino superior com portas de quartos numeradas, quadros, arandelas e lustres.
