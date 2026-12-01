@@ -39,7 +39,7 @@
 - [x] **08 - Cemitério** (`concepts/08_cemiterio.jpg`)
   - *Foco:* Conectar aos muros de pedra da Piscina. Caminhos de pedra cruzados, lápides e túmulos variados, grades baixas, mausoléus nos cantos, árvores/heras subindo nos muros de tijolo e posto iluminado em ciano no fundo esquerdo.
 
-- [ ] **09 - Área de Extração / Fuga** (`concepts/09_extracao.jpg`)
+- [x] **09 - Área de Extração / Fuga** (`concepts/09_extracao.jpg`)
   - *Foco:* Veículo blindado preto fosco com faixa neon magenta e **portas abertas** pronto para carregamento, zona de extração no chão com grades metálicas, faixas amarelo/preto, LEDs verdes e gerador; abrir/conectar a parede oposta com saída para a rua de fuga; passarela elevada na esquerda e coberturas táticas no pátio.
 
 ---
