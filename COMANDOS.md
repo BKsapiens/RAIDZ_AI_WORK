@@ -1,0 +1,1 @@
+dar uma olhada em todo o mapa e oq precisar arrumar, arrume
