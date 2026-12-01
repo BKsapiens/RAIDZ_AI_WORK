@@ -27,7 +27,7 @@
 - [x] **04 - Beco ao Lado do Banco** (`concepts/04_beco_banco.jpg`)
   - *Foco:* Muro divisório de concreto desgastado com conduítes e arandelas, caçambas de lixo, caixas de madeira e sacos de areia na lateral do Banco, poças d'água e folhas secas no chão.
 
-- [ ] **05 - Corredor Traseiro / Posto Tático** (`concepts/05_corredor_traseiro.jpg`)
+- [x] **05 - Corredor Traseiro / Posto Tático** (`concepts/05_corredor_traseiro.jpg`)
   - *Foco:* Divisória central, caçamba verde e caixas na parede, poças e rachaduras no chão, e posto avançado no canto com tenda amarela, LEDs ciano nas bordas e console tático iluminado.
 
 - [ ] **06 - Frente do Banco (Setor 04 / Ponto A)** (`concepts/06_frente_banco.jpg`)
