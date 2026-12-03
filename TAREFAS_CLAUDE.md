@@ -62,7 +62,7 @@ Hoje as cartas executam a lógica corretamente, mas carecem de impacto visual e 
   - Remover os **Mods de exemplo** (`MOD 01` / `MOD 02` placeholder) onde não houver modificações reais cadastradas.
   - Cadastrar os **`ProductId` reais** dos pacotes de Gemas em `EconomyConfig` e validar o fluxo com `MarketplaceService:PromptProductPurchase`.
 
-## 8. Visual do Pavio
+## 8. Visual do Pavio ✅ (pavio do tempo concluído — o avatar do personagem Pavio segue com o BK)
 - **Objetivo:** Implementar e polir o visual do **Pavio** no mapa/interface, garantindo boa leitura de tempo restante, contraste com a iluminação de fim de tarde (*golden hour*) e feedback claro de urgência para ambos os times.
 
 ## 9. Sistema de LOD Integrado ao Menu de Gráficos

@@ -26,4 +26,5 @@ Os IDs ficam em `ReplicatedStorage/Configs/AudioConfig`. Para trocar um som, sub
 | carta_cortina.ogg | Cortina Sonora (alcance curto de propósito) | 136136111062316 |
 | carta_rastreador.ogg | Rastreador | 81060767530126 |
 | carta_puf.ogg | Rastro Falso | 90126005099446 |
+| ui_tick.ogg | tic dos últimos 10s do round | 137356073489727 |
 | musica_lobby.ogg | música do lobby (loop de 38s, 100 BPM) | 120576139730426 |
