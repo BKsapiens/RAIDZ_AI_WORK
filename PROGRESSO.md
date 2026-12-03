@@ -33,3 +33,13 @@ Acompanhamento visual lado a lado entre as concept arts (`/concepts`) e os print
 | **Hotel â€” Fachada Sul (PÃ¡tio Baixo)** | ![Fachada Hotel](progresso/fachada_hotel.jpg) |
 | **Loja â€” Fachada Sul (PÃ¡tio Alto / Zone A)** | ![Fachada Loja Sul](progresso/fachada_loja_patio_alto.jpg) |
 | **Loja â€” Fachada Leste (ExtraÃ§Ã£o / Antiguidades & Penhores)** | ![Fachada Loja Leste](progresso/fachada_loja_extracao.jpg) |
+
+---
+
+## Código / Gameplay (Claude)
+
+| Data | Tarefa | Resumo | Print |
+| :-: | :--- | :--- | :---: |
+| 03/12/2026 | **1 — Animações e VFX das Cartas** | Novo `CartasVFXCliente` + remote `VFXCarta` (servidor manda, todos os clientes desenham; quantidade de partículas segue o preset de gráficos). **Smoke:** rastro no arremesso, estouro com poeira em anel e borda de fumaça fervendo nas bolhas. **Pulso PEM:** casca de energia ciano, 2 anéis, faíscas, raios elétricos, luz e tranco de câmera; aparelhos quebrados soltam faíscas e quem é silenciado fica estalando. **Dash:** rastro ciano, poeira no pé, fantasmas (pra quem vê de fora) e chute de FOV pra quem usa. **Demais cartas:** Flash (clarão), Chamariz (clarão de cano nos tiros falsos), Cortina (ondas subindo), Adrenalina (brasas no corpo), Rastro Falso (puf), Gancho (corda visível pra todos + impacto), Troca Rápida (feixe), Sensor/Mina/Barreira/Tranca (pulso ao colocar), Mina (estouro), Rastreador (impacto). **3ª pessoa:** gestos de braço (arremessar, colocar, usar, apontar) no `Animacoes3PCliente`. | ![Smoke](progresso/vfx_carta_smoke.jpg) ![PEM](progresso/vfx_carta_pulso_pem.jpg) |
+
+**Skins integradas do `SKINS_PENDENTES.md`:** nenhuma ainda (arquivo vazio).

@@ -8,7 +8,7 @@ Este documento reúne as 10 frentes prioritárias para preparar o **RAIDZ** para
 
 ---
 
-## 1. Animações e VFX do Uso das Cartas
+## 1. Animações e VFX do Uso das Cartas ✅ (concluído — ver PROGRESSO.md)
 Hoje as cartas executam a lógica corretamente, mas carecem de impacto visual e feedback imediato.
 - **Objetivo:** Implementar animações de uso (1ª e 3ª pessoa) e efeitos visuais (VFX) replicados para todos os jogadores na partida.
 - **Prioridades iniciais:**
