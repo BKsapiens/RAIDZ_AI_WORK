@@ -71,7 +71,7 @@ Hoje as cartas executam a lógica corretamente, mas carecem de impacto visual e 
   - Conectar o controle de **LOD (Level of Detail)** de modelos/props e distância de renderização diretamente ao menu de **Configurações / Gráficos** (junto com os perfis `Alto`, `Médio` e `Desempenho` já previstos no `LightingController`).
   - Garantir que personagens, armas e objetivos nunca percam legibilidade nos perfis mais baixos.
 
-## 10. Logística da Beta Fechada
+## 10. Logística da Beta Fechada ✅ (concluído — ver BETA.md)
 - **Objetivo:** Estruturar o fluxo de operação e coleta de feedback para o teste fechado.
 - **Entregáveis:**
   - Estrutura de controle de acesso / **lista de testadores** (whitelist por `UserId` no servidor, com entrega da insígnia de *Beta Tester*).
