@@ -33,7 +33,7 @@ Hoje as cartas executam a lógica corretamente, mas carecem de impacto visual e 
     - Tempo estimado de jogo (em partidas e horas) para comprar cada tier de skin (Comum/Simples, Rara, Épica/Detalhada) e pacotes de cartas.
   - **Importante:** Apresentar a proposta para aprovação antes de aplicar os números finais em `EconomyConfig` e `BattlePassConfig`.
 
-## 4. Redesign do HUD da Partida
+## 4. Redesign do HUD da Partida ✅ (concluído — ver PROGRESSO.md)
 - **Objetivo:** Elevar o HUD in-game ao mesmo padrão visual da **Loja**, **Passe** e **Deck** novos.
 - **Elementos obrigatórios:**
   - **Kill Feed** com retratos/ícones limpos e leitura rápida de equipe.
