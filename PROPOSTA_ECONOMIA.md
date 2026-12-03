@@ -1,6 +1,6 @@
 # PROPOSTA DE ECONOMIA — RAIDZ (Tarefa 3)
 
-> **Status: ✅ APROVADO E APLICADO (03/12/2026).** Falta só o BK criar os 4 Developer Products e mandar os ProductIds.
+> **Status: ✅ APROVADO E APLICADO (03/12/2026).** Developer Products criados: 3739036850 (200), 3739036917 (500), 3739036928 (1.320), 3739036940 (3.000).
 > Depois de aprovado, o Claude aplica em `EconomiaOffGameConfig`, `BattlePassConfig`, `SkinsConfig` e `EconomyConfig`.
 
 ## Premissas usadas nas contas

@@ -24,7 +24,7 @@ Hoje as cartas executam a lógica corretamente, mas carecem de impacto visual e 
   - Validar se as skins equipadas (personagens e armas) estão sendo renderizadas corretamente para os outros jogadores.
   - Ajustar a configuração `JogadoresPorPartida` (que hoje exige 2 fixos) para suportar um **mínimo flexível** (ex: `MinPlayers` configurável para testes/beta e escalando automaticamente até 10 jogadores).
 
-## 3. Equilíbrio da Economia ✅ (aplicado — ver PROPOSTA_ECONOMIA.md; faltam os ProductIds)
+## 3. Equilíbrio da Economia ✅ (aplicado — ver PROPOSTA_ECONOMIA.md)
 - **Objetivo:** Estruturar uma tabela de progressão justa e sustentável antes de alterar os valores em produção.
 - **Ação esperada do Claude:**
   - Montar uma **proposta de tabela** contendo:
@@ -55,7 +55,7 @@ Hoje as cartas executam a lógica corretamente, mas carecem de impacto visual e 
   - Ensinar o objetivo principal: **roubar/pegar o item e completar a Extração**.
   - Curto, direto e com opção de pular/repetir pelo menu do lobby.
 
-## 7. Ajustes Finais da Loja
+## 7. Ajustes Finais da Loja ✅ (concluído — ver PROGRESSO.md)
 - **Objetivo:** Limpar placeholders e padronizar a nomenclatura comercial.
 - **Checklist:**
   - Padronizar a exibição de moeda em toda a UI (definir e aplicar consistentemente `$` ou `CR`, sem misturar os dois).
