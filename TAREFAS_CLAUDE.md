@@ -48,7 +48,7 @@ Hoje as cartas executam a lógica corretamente, mas carecem de impacto visual e 
   - Categorias: **Tiros e Recargas**, **Efeitos de Cartas (ativação/impacto)**, **Interface (hover, clique, compra, abertura de pacote, resgate do passe)** e **Música do Lobby**.
   - Garantir volume balanceado e atenuação 3D correta (`RollOffMode`) para sons táticos (passos, tiros, Cortina Sonora e Passos Leves).
 
-## 6. Tutorial Interativo (Partida Guiada Curta)
+## 6. Tutorial Interativo (Partida Guiada Curta) ✅ (concluído — ver PROGRESSO.md)
 - **Objetivo:** Criar uma experiência inicial rápida para novos jogadores entenderem o loop principal do *RAIDZ*.
 - **Fluxo sugerido:**
   - Ensinar movimentação básica e uso do **Deck / Cartas**.
