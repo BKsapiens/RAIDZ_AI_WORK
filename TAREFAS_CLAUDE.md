@@ -65,7 +65,7 @@ Hoje as cartas executam a lógica corretamente, mas carecem de impacto visual e 
 ## 8. Visual do Pavio ✅ (pavio do tempo concluído — o avatar do personagem Pavio segue com o BK)
 - **Objetivo:** Implementar e polir o visual do **Pavio** no mapa/interface, garantindo boa leitura de tempo restante, contraste com a iluminação de fim de tarde (*golden hour*) e feedback claro de urgência para ambos os times.
 
-## 9. Sistema de LOD Integrado ao Menu de Gráficos
+## 9. Sistema de LOD Integrado ao Menu de Gráficos ✅ (concluído — ver PROGRESSO.md)
 - **Objetivo:** Otimizar performance para PCs intermediários e fracos sem sacrificar a leitura competitiva.
 - **Checklist:**
   - Conectar o controle de **LOD (Level of Detail)** de modelos/props e distância de renderização diretamente ao menu de **Configurações / Gráficos** (junto com os perfis `Alto`, `Médio` e `Desempenho` já previstos no `LightingController`).
