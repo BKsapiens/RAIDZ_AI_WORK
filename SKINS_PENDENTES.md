@@ -1,10 +1,12 @@
 # SKINS_PENDENTES — Skins Prontas para Integração na Loja (RAIDZ)
 
+> **Integradas pelo Claude em 03/12:** Eco, Elo, Fantasma, Brecha, Pulso e Sentinela (24 skins), em `ReplicatedStorage/Configs/SkinsConfig`. Preços: complexas por Gemas (Lendária 250, Épica 180); básicas por Créditos (Tática 2.500, Rara 1.800, Básica 1.200). Os tipos de acessório foram conferidos no catálogo. Novos lotes: adicione com `[PENDENTE]`.
+
 Este arquivo reúne os lotes de skins finalizados no **Catalog Creator** (salvos em suas respectivas pastas e verificados em Rig R6, todos os itens à venda no catálogo) prontos para o Claude integrar em `ReplicatedStorage/Configs/SkinsConfig`.
 
 ---
 
-## [PENDENTE] Eco Skins
+## [INTEGRADO] Eco Skins
 
 > Pasta no Catalog Creator: `Eco Skins` (4 skins concluídas; somadas à `Eco Glitch` já existente = 5/5 skins de loja completas).
 > Todos os itens novos conferidos (`IsForSale = true`), compatíveis com Rig R6 (sem layered clothing) e preservando integralmente a identidade base da Eco (`Head = 82113642404818`, `Hair = 16200202276`, óculos escuros `129703155646269`, bandagem facial `118576934068135` e videiras no ombro `139364580058442`).
@@ -70,7 +72,9 @@ Este arquivo reúne os lotes de skins finalizados no **Catalog Creator** (salvos
 
 ---
 
-## [PENDENTE] Elo Skins
+## [INTEGRADO] Elo Skins
+
+> ⚠️ Integrado sem a peça layered `11703084494` (Jacket) da `Elo Cristal`: roupa em camadas não aparece no R6 da partida, então ela ficaria só no lobby. Se quiser o sobretudo, troque por uma camisa clássica (Shirt) parecida.
 
 > Pasta no Catalog Creator: `Skins de Elo` (4 skins concluídas; somadas à `Elo Contrabandista` já existente = 5/5 skins de loja completas).
 > Observação: `Elo Cristal` contém 1 peça layered (`11703084494`, Jacket, Order 7) já montada pelo criador na pasta `Skins de Elo`.
@@ -137,7 +141,7 @@ Este arquivo reúne os lotes de skins finalizados no **Catalog Creator** (salvos
 
 ---
 
-## [PENDENTE] Fantasma Skins
+## [INTEGRADO] Fantasma Skins
 
 > Pasta no Catalog Creator: `Fantasma Skins` (4 skins concluídas; somadas à `Fantasma Ilusionista` já existente = 5/5 skins de loja completas).
 > Todos os itens novos conferidos (`IsForSale = true`), compatíveis com Rig R6 (sem layered clothing) e preservando integralmente a identidade base do Fantasma (`Head = 108646913163279`, fedora `15112930306`, cabelo preto `102114308142639` e óculos `79069681013023`).
@@ -203,7 +207,7 @@ Este arquivo reúne os lotes de skins finalizados no **Catalog Creator** (salvos
 
 ---
 
-## [PENDENTE] Brecha Skins
+## [INTEGRADO] Brecha Skins
 
 > Pasta no Catalog Creator: `Brecha Skins` (4 skins concluídas; somadas à `Brecha Demolidor` já existente = 5/5 skins de loja completas).
 > Todos os itens novos conferidos (`IsForSale = true`), compatíveis com Rig R6 (sem layered clothing) e preservando integralmente a identidade base do Brecha (`Head = 110134208515102`, gorro preto `83960657335506`, cabelo castanho `80472464811225` e cachecol vermelho `79576232848195`).
@@ -269,7 +273,7 @@ Este arquivo reúne os lotes de skins finalizados no **Catalog Creator** (salvos
 
 ---
 
-## [PENDENTE] Pulso Skins
+## [INTEGRADO] Pulso Skins
 
 > Pasta no Catalog Creator: `Pulso Skins` (4 skins concluídas; somadas à `Pulso Paramédico` já existente = 5/5 skins de loja completas).
 > Todos os itens novos conferidos (`IsForSale = true`; na `Pulso Guarda de Cofre` foi reutilizada exatamente a mesma camisa `123567831807256` + calça `132134555279363` de `Rasante Uniforme da CT` para manter o par canônico de lore), compatíveis com Rig R6 (sem layered clothing) e preservando integralmente a identidade base do Pulso (`Head = 71703642626449`, boné `73439249698852`, cabelo rosa `125274547108275` e tapa-olho `16492142863`).
@@ -335,7 +339,7 @@ Este arquivo reúne os lotes de skins finalizados no **Catalog Creator** (salvos
 
 ---
 
-## [PENDENTE] Sentinela Skins
+## [INTEGRADO] Sentinela Skins
 
 > Pasta no Catalog Creator: `Sentinela Skins` (4 skins concluídas; somadas à `Sentinela Guarda Real` já existente = 5/5 skins de loja completas).
 > Todos os itens novos conferidos (`IsForSale = true`), compatíveis com Rig R6 (sem layered clothing) e preservando integralmente a identidade base do Sentinela (`Head = 103333024244780`, gorro `93054414067930` e cabelo castanho `124829070704213`).
