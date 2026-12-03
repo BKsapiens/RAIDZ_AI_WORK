@@ -24,7 +24,7 @@ Hoje as cartas executam a lógica corretamente, mas carecem de impacto visual e 
   - Validar se as skins equipadas (personagens e armas) estão sendo renderizadas corretamente para os outros jogadores.
   - Ajustar a configuração `JogadoresPorPartida` (que hoje exige 2 fixos) para suportar um **mínimo flexível** (ex: `MinPlayers` configurável para testes/beta e escalando automaticamente até 10 jogadores).
 
-## 3. Equilíbrio da Economia
+## 3. Equilíbrio da Economia ✅ (aplicado — ver PROPOSTA_ECONOMIA.md; faltam os ProductIds)
 - **Objetivo:** Estruturar uma tabela de progressão justa e sustentável antes de alterar os valores em produção.
 - **Ação esperada do Claude:**
   - Montar uma **proposta de tabela** contendo:

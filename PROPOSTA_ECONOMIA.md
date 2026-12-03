@@ -1,6 +1,6 @@
 # PROPOSTA DE ECONOMIA — RAIDZ (Tarefa 3)
 
-> **Status: aguardando aprovação do BK.** Nada aqui foi aplicado no jogo ainda.
+> **Status: ✅ APROVADO E APLICADO (03/12/2026).** Falta só o BK criar os 4 Developer Products e mandar os ProductIds.
 > Depois de aprovado, o Claude aplica em `EconomiaOffGameConfig`, `BattlePassConfig`, `SkinsConfig` e `EconomyConfig`.
 
 ## Premissas usadas nas contas
