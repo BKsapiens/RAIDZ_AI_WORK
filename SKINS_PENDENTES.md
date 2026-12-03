@@ -401,3 +401,17 @@ Este arquivo reúne os lotes de skins finalizados no **Catalog Creator** (salvos
     Descricao = "Visual casual fora de serviço com camiseta branca lisa e jeans azul clássico.",
 },
 ```
+
+---
+
+## [INTEGRADO] Véu, Cadeado e Caçador Skins (lote 2, colado no chat)
+
+Integradas direto no `SkinsConfig` em 03/12/2026 (12 skins). Todos os acessórios foram conferidos no catálogo: os tipos batem e estão à venda.
+
+| Personagem | Complexa (Gemas) | Tática 2.500 CR | Rara 1.800 CR | Básica 1.200 CR |
+|---|---|---|---|---|
+| Véu | Maestra do Silêncio (Lendária, 250 ◆) | Biblioteca | Inverno | Corredora |
+| Cadeado | Cofre-Forte (Épica, 180 ◆) | Noite | Serralheira | Escola de Arte |
+| Caçador | Inspetor-Chefe (Épica, 180 ◆) | Arquivo | Capa de Chuva | Folga |
+
+Ids: `veu_maestra_do_silencio`, `veu_biblioteca`, `veu_inverno`, `veu_corredora`, `cadeado_cofre_forte`, `cadeado_noite`, `cadeado_serralheira`, `cadeado_escola_de_arte`, `cacador_inspetor_chefe`, `cacador_arquivo`, `cacador_capa_de_chuva`, `cacador_folga`.
