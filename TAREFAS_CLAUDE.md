@@ -41,7 +41,7 @@ Hoje as cartas executam a lógica corretamente, mas carecem de impacto visual e 
   - **Indicador de Cartas** (slots ativos, cargas restantes, cooldown visual e destaque para passivas ativas).
   - Manter a tela limpa para não atrapalhar a mira durante tiroteios.
 
-## 5. Áudio e Sons Próprios
+## 5. Áudio e Sons Próprios ✅ (concluído — ver audio/README.md)
 - **Objetivo:** Substituir qualquer áudio genérico ou de outros jogos por uma identidade sonora própria do *RAIDZ*.
 - **Escopo:**
   - Centralizar todos os IDs em um módulo dedicado (`ReplicatedStorage/Configs/AudioConfig`).
