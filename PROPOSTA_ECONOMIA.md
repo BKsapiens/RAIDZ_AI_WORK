@@ -94,12 +94,14 @@ O passe premium devolve 550 ◆ na trilha paga e custa 500 ◆. Quem compra uma 
 
 ### 2.5 Pacotes de Gemas em Robux
 
+> **Atualizado em 03/12 (pedido do BK, opção "meio-termo"):** os preços baixaram. Agora uma skin de Gemas sai por ~100–160 Robux e o Passe por ~300.
+
 | Pacote | Gemas | Bônus | Total | Preço sugerido |
 |---|---|---|---|---|
-| gemas_200 | 200 | — | 200 | **199 R$** |
-| gemas_500 | 500 | — | 500 | **449 R$** |
-| gemas_1200 | 1.200 | +10% | 1.320 | **949 R$** |
-| gemas_2500 | 2.500 | +20% | 3.000 | **1.899 R$** |
+| gemas_200 | 200 | — | 200 | ~~199~~ **129 Robux** |
+| gemas_500 | 500 | — | 500 | ~~449~~ **299 Robux** |
+| gemas_1200 | 1.200 | +10% | 1.320 | ~~949~~ **599 Robux** |
+| gemas_2500 | 2.500 | +20% | 3.000 | ~~1.899~~ **1.199 Robux** |
 
 Por referência: uma skin complexa de 150 a 250 ◆ custa ~150 a 250 R$, e o passe (500 ◆) sai por ~449 R$.
 
